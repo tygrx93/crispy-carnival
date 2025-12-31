@@ -1,0 +1,143 @@
+{
+  "symptomClusters": [
+    {
+      "id": "headache-tension",
+      "label": "Tension-type head discomfort",
+      "description": "Sensations of pressure, tightness, or band-like feelings around the head, often associated with muscle tension in the neck and shoulders.",
+      "category": "sensory",
+      "relatedSymptoms": ["neck-tension", "stress-general", "eye-strain"],
+      "keywords": ["headache", "head pressure", "tension headache", "tight head", "band around head", "head tension"],
+      "disclaimer": "Persistent or severe head pain requires medical evaluation."
+    },
+    {
+      "id": "neck-tension",
+      "label": "Neck and shoulder tension",
+      "description": "Feelings of stiffness, tightness, or muscular tension in the neck and shoulder area.",
+      "category": "musculoskeletal",
+      "relatedSymptoms": ["headache-tension", "stress-general", "upper-back-tension"],
+      "keywords": ["stiff neck", "neck pain", "shoulder tension", "tight shoulders", "neck stiffness", "trapezius tension"]
+    },
+    {
+      "id": "stress-general",
+      "label": "General stress and tension",
+      "description": "Overall feelings of stress, mental tension, or difficulty unwinding. May include physical manifestations of stress.",
+      "category": "emotional",
+      "relatedSymptoms": ["anxiety-mild", "sleep-difficulty", "neck-tension"],
+      "keywords": ["stress", "stressed", "tense", "wound up", "can't relax", "overwhelmed", "tension"]
+    },
+    {
+      "id": "anxiety-mild",
+      "label": "Mild anxious feelings",
+      "description": "Feelings of unease, worry, or nervousness that do not rise to clinical anxiety levels.",
+      "category": "emotional",
+      "relatedSymptoms": ["stress-general", "sleep-difficulty", "digestive-upset"],
+      "keywords": ["anxious", "anxiety", "nervous", "worried", "uneasy", "apprehensive", "on edge"],
+      "disclaimer": "Persistent anxiety symptoms should be discussed with a mental health professional."
+    },
+    {
+      "id": "sleep-difficulty",
+      "label": "Difficulty falling or staying asleep",
+      "description": "Trouble initiating sleep, maintaining sleep, or feeling unrested upon waking.",
+      "category": "sleep",
+      "relatedSymptoms": ["stress-general", "anxiety-mild", "fatigue-general"],
+      "keywords": ["insomnia", "can't sleep", "trouble sleeping", "restless sleep", "wake up tired", "sleep problems"],
+      "disclaimer": "Chronic sleep issues warrant medical evaluation."
+    },
+    {
+      "id": "fatigue-general",
+      "label": "General fatigue and low energy",
+      "description": "Persistent feelings of tiredness, low energy, or lack of vitality.",
+      "category": "energy",
+      "relatedSymptoms": ["sleep-difficulty", "stress-general", "digestive-upset"],
+      "keywords": ["tired", "fatigue", "exhausted", "low energy", "no energy", "drained", "lethargic"],
+      "disclaimer": "Unexplained persistent fatigue requires medical evaluation."
+    },
+    {
+      "id": "digestive-upset",
+      "label": "Digestive discomfort",
+      "description": "General feelings of digestive unease, including bloating, mild nausea, or irregular digestion.",
+      "category": "digestive",
+      "relatedSymptoms": ["stress-general", "anxiety-mild", "appetite-low"],
+      "keywords": ["upset stomach", "bloated", "nausea", "indigestion", "stomach discomfort", "digestive issues"],
+      "disclaimer": "Persistent digestive symptoms require medical evaluation."
+    },
+    {
+      "id": "appetite-low",
+      "label": "Reduced appetite",
+      "description": "Decreased interest in food or reduced hunger signals.",
+      "category": "digestive",
+      "relatedSymptoms": ["stress-general", "digestive-upset", "fatigue-general"],
+      "keywords": ["no appetite", "not hungry", "lost appetite", "don't feel like eating"]
+    },
+    {
+      "id": "menstrual-discomfort",
+      "label": "Menstrual-related discomfort",
+      "description": "Discomfort, cramping, or tension associated with the menstrual cycle.",
+      "category": "other",
+      "relatedSymptoms": ["lower-back-discomfort", "stress-general", "fatigue-general"],
+      "keywords": ["period pain", "menstrual cramps", "period discomfort", "PMS", "menstrual"],
+      "disclaimer": "Severe or unusual menstrual symptoms require medical evaluation."
+    },
+    {
+      "id": "lower-back-discomfort",
+      "label": "Lower back discomfort",
+      "description": "Aching, stiffness, or tension in the lower back region.",
+      "category": "musculoskeletal",
+      "relatedSymptoms": ["fatigue-general", "stress-general", "menstrual-discomfort"],
+      "keywords": ["lower back pain", "back ache", "lumbar pain", "sore back", "back tension"],
+      "disclaimer": "Persistent or severe back pain requires medical evaluation."
+    },
+    {
+      "id": "upper-back-tension",
+      "label": "Upper back tension",
+      "description": "Tension, stiffness, or discomfort in the upper back and between the shoulder blades.",
+      "category": "musculoskeletal",
+      "relatedSymptoms": ["neck-tension", "stress-general", "headache-tension"],
+      "keywords": ["upper back pain", "between shoulders", "thoracic tension", "upper back stiff"]
+    },
+    {
+      "id": "eye-strain",
+      "label": "Eye fatigue and strain",
+      "description": "Tired, dry, or strained feeling in the eyes, often from extended focus or screen use.",
+      "category": "sensory",
+      "relatedSymptoms": ["headache-tension", "neck-tension", "fatigue-general"],
+      "keywords": ["eye strain", "tired eyes", "dry eyes", "eye fatigue", "screen fatigue"]
+    },
+    {
+      "id": "cold-symptoms",
+      "label": "Common cold sensations",
+      "description": "Early feelings of a cold coming on, such as slight congestion or throat tickle.",
+      "category": "respiratory",
+      "relatedSymptoms": ["fatigue-general", "headache-tension"],
+      "keywords": ["catching cold", "stuffy nose", "congestion", "sniffles", "scratchy throat"],
+      "disclaimer": "This is not treatment for illness. Consult healthcare provider for any illness."
+    },
+    {
+      "id": "emotional-overwhelm",
+      "label": "Emotional overwhelm",
+      "description": "Feelings of being emotionally flooded, having difficulty processing emotions, or feeling stuck.",
+      "category": "emotional",
+      "relatedSymptoms": ["stress-general", "anxiety-mild", "sleep-difficulty"],
+      "keywords": ["overwhelmed", "emotional", "can't cope", "stuck", "frustrated", "irritable"],
+      "disclaimer": "Persistent emotional difficulties warrant professional support."
+    },
+    {
+      "id": "focus-difficulty",
+      "label": "Difficulty concentrating",
+      "description": "Trouble maintaining focus, mental fog, or scattered attention.",
+      "category": "other",
+      "relatedSymptoms": ["fatigue-general", "stress-general", "sleep-difficulty"],
+      "keywords": ["can't focus", "brain fog", "distracted", "concentration", "scattered", "unfocused"]
+    }
+  ],
+  "categories": [
+    { "id": "musculoskeletal", "label": "Body Tension & Discomfort", "icon": "body" },
+    { "id": "digestive", "label": "Digestive Feelings", "icon": "stomach" },
+    { "id": "respiratory", "label": "Respiratory Sensations", "icon": "lungs" },
+    { "id": "emotional", "label": "Emotional States", "icon": "heart" },
+    { "id": "sleep", "label": "Sleep & Rest", "icon": "moon" },
+    { "id": "energy", "label": "Energy & Vitality", "icon": "lightning" },
+    { "id": "sensory", "label": "Sensory Experiences", "icon": "eye" },
+    { "id": "other", "label": "Other", "icon": "circle" }
+  ]
+}

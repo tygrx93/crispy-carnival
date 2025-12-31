@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0f1115;
+  --color-surface: #1a1d23;
+  --color-surface-light: #252830;
+  --color-text: #e9ecef;
+  --color-text-muted: #868e96;
+  --color-accent: #4a6fa5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4148;
+}
+
+/* Focus styles for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Selection styling */
+::selection {
+  background-color: rgba(74, 111, 165, 0.3);
+}
+
+/* Smooth transitions globally */
+* {
+  transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Canvas container */
+.canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Educational badge styling */
+.educational-badge {
+  @apply inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium rounded-full;
+  @apply bg-amber-500/10 text-amber-400 border border-amber-500/20;
+}
+
+/* Confidence bar styling */
+.confidence-bar {
+  @apply h-2 rounded-full overflow-hidden bg-surface-lighter;
+}
+
+.confidence-bar-fill {
+  @apply h-full rounded-full transition-all duration-500;
+}
+
+/* Glass morphism panels */
+.glass-panel {
+  @apply bg-surface/80 backdrop-blur-xl border border-white/5 rounded-xl shadow-2xl;
+}
+
+/* Point glow effect for 3D */
+@keyframes point-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 2px currentColor);
+  }
+  50% {
+    filter: drop-shadow(0 0 8px currentColor);
+  }
+}
+
+.point-glow {
+  animation: point-glow 2s ease-in-out infinite;
+}

@@ -1,0 +1,396 @@
+{
+  "points": [
+    {
+      "id": "LI4",
+      "names": {
+        "primary": "Hegu",
+        "code": "LI4",
+        "chinese": "合谷",
+        "alternates": ["Hoku", "Union Valley", "Joining Valley"]
+      },
+      "location": {
+        "position": { "x": 0.15, "y": 0.42, "z": 0.12 },
+        "region": "hand",
+        "anatomicalDescription": "On the dorsum of the hand, between the 1st and 2nd metacarpal bones, at the midpoint of the 2nd metacarpal bone on the radial side.",
+        "locatingMethod": "With the thumb and index finger together, the point is at the highest point of the muscle bulge."
+      },
+      "meridians": [
+        { "meridianId": "large-intestine", "schoolId": "tcm-classical", "isPrimary": true },
+        { "meridianId": "large-intestine", "schoolId": "tcm-modern", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "metal",
+        "pointType": "source",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "five-element",
+            "attributes": { "function": "Command point of face and mouth" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only", "Not to be used as treatment - educational only"],
+        "pregnancy": "Traditionally avoided during pregnancy in many schools",
+        "contraindications": ["Consult healthcare provider before any practice"]
+      }
+    },
+    {
+      "id": "LV3",
+      "names": {
+        "primary": "Taichong",
+        "code": "LV3",
+        "chinese": "太冲",
+        "alternates": ["Great Surge", "Supreme Rush"]
+      },
+      "location": {
+        "position": { "x": 0.08, "y": 0.05, "z": 0.15 },
+        "region": "foot",
+        "anatomicalDescription": "On the dorsum of the foot, in the depression distal to the junction of the 1st and 2nd metatarsal bones.",
+        "locatingMethod": "Slide finger from web between big toe and second toe toward ankle until depression is felt."
+      },
+      "meridians": [
+        { "meridianId": "liver", "schoolId": "tcm-classical", "isPrimary": true },
+        { "meridianId": "liver", "schoolId": "tcm-modern", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "wood",
+        "pointType": "source",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "five-element",
+            "attributes": { "function": "Earth point on Wood meridian" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "ST36",
+      "names": {
+        "primary": "Zusanli",
+        "code": "ST36",
+        "chinese": "足三里",
+        "alternates": ["Leg Three Miles", "Three Leg Mile"]
+      },
+      "location": {
+        "position": { "x": 0.12, "y": 0.22, "z": 0.08 },
+        "region": "lower_leg",
+        "anatomicalDescription": "On the anterior aspect of the lower leg, 3 cun below ST35, one finger-breadth lateral to the anterior crest of the tibia.",
+        "locatingMethod": "Four finger-widths below the knee cap, one finger-width lateral to the shin bone."
+      },
+      "meridians": [
+        { "meridianId": "stomach", "schoolId": "tcm-classical", "isPrimary": true },
+        { "meridianId": "stomach", "schoolId": "tcm-modern", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "earth",
+        "pointType": "other",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-classical",
+            "attributes": { "function": "Sea of Nourishment point" }
+          },
+          {
+            "schoolId": "japanese-meridian",
+            "attributes": { "function": "Major tonification point" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "PC6",
+      "names": {
+        "primary": "Neiguan",
+        "code": "PC6",
+        "chinese": "内关",
+        "alternates": ["Inner Pass", "Inner Gate", "Inner Frontier Gate"]
+      },
+      "location": {
+        "position": { "x": 0.18, "y": 0.38, "z": 0.02 },
+        "region": "forearm",
+        "anatomicalDescription": "On the palmar aspect of the forearm, 2 cun above the transverse crease of the wrist, between the tendons of palmaris longus and flexor carpi radialis.",
+        "locatingMethod": "Three finger-widths above the wrist crease, between the two tendons."
+      },
+      "meridians": [
+        { "meridianId": "pericardium", "schoolId": "tcm-classical", "isPrimary": true },
+        { "meridianId": "pericardium", "schoolId": "tcm-modern", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "fire",
+        "pointType": "connecting",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-modern",
+            "attributes": { "function": "Confluent point of Yin Wei Mai" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "SP6",
+      "names": {
+        "primary": "Sanyinjiao",
+        "code": "SP6",
+        "chinese": "三阴交",
+        "alternates": ["Three Yin Intersection", "Three Yin Meeting"]
+      },
+      "location": {
+        "position": { "x": -0.1, "y": 0.18, "z": 0.02 },
+        "region": "lower_leg",
+        "anatomicalDescription": "On the medial aspect of the lower leg, 3 cun above the prominence of the medial malleolus, posterior to the medial border of the tibia.",
+        "locatingMethod": "Four finger-widths above the inner ankle bone, just behind the shin bone."
+      },
+      "meridians": [
+        { "meridianId": "spleen", "schoolId": "tcm-classical", "isPrimary": true },
+        { "meridianId": "spleen", "schoolId": "tcm-modern", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "earth",
+        "pointType": "other",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-classical",
+            "attributes": { "function": "Meeting of three yin meridians of leg" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "pregnancy": "Traditionally avoided during pregnancy",
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "GB20",
+      "names": {
+        "primary": "Fengchi",
+        "code": "GB20",
+        "chinese": "风池",
+        "alternates": ["Wind Pool", "Wind Pond"]
+      },
+      "location": {
+        "position": { "x": 0.08, "y": 0.92, "z": -0.06 },
+        "region": "neck",
+        "anatomicalDescription": "At the base of the skull, in the depression between the origins of sternocleidomastoid and trapezius muscles.",
+        "locatingMethod": "In the hollow at the base of the skull, about two inches from the midline."
+      },
+      "meridians": [
+        { "meridianId": "gallbladder", "schoolId": "tcm-classical", "isPrimary": true },
+        { "meridianId": "gallbladder", "schoolId": "tcm-modern", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "wood",
+        "pointType": "other",
+        "schoolSpecificAttributes": []
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only", "Avoid deep pressure"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "GV20",
+      "names": {
+        "primary": "Baihui",
+        "code": "GV20",
+        "chinese": "百会",
+        "alternates": ["Hundred Meetings", "Hundred Convergences"]
+      },
+      "location": {
+        "position": { "x": 0, "y": 1.0, "z": 0 },
+        "region": "head",
+        "anatomicalDescription": "On the midline of the head, at the intersection of a line connecting the apexes of the ears and the midline.",
+        "locatingMethod": "At the crown of the head, at the intersection of the midline and the line connecting ear tips."
+      },
+      "meridians": [
+        { "meridianId": "governing", "schoolId": "tcm-classical", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": null,
+        "pointType": "other",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-classical",
+            "attributes": { "function": "Sea of Marrow point, meeting of all yang" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Very gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "KI1",
+      "names": {
+        "primary": "Yongquan",
+        "code": "KI1",
+        "chinese": "涌泉",
+        "alternates": ["Gushing Spring", "Bubbling Spring"]
+      },
+      "location": {
+        "position": { "x": 0.02, "y": 0.02, "z": -0.05 },
+        "region": "foot",
+        "anatomicalDescription": "On the sole of the foot, in the depression appearing when the foot is plantar flexed, at the junction of the anterior and middle third of the sole.",
+        "locatingMethod": "On the sole, in the depression when toes are pointed down, about one-third from the toes."
+      },
+      "meridians": [
+        { "meridianId": "kidney", "schoolId": "tcm-classical", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "water",
+        "pointType": "other",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "five-element",
+            "attributes": { "function": "Wood point on Water meridian - sedation point" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Moderate pressure appropriate"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "LU7",
+      "names": {
+        "primary": "Lieque",
+        "code": "LU7",
+        "chinese": "列缺",
+        "alternates": ["Broken Sequence", "Narrow Defile"]
+      },
+      "location": {
+        "position": { "x": 0.16, "y": 0.4, "z": 0.04 },
+        "region": "forearm",
+        "anatomicalDescription": "On the radial aspect of the forearm, superior to the styloid process of the radius, 1.5 cun above the transverse crease of the wrist.",
+        "locatingMethod": "Cross thumbs with index fingers extended; point is at tip of index finger on wrist."
+      },
+      "meridians": [
+        { "meridianId": "lung", "schoolId": "tcm-classical", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "metal",
+        "pointType": "connecting",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-classical",
+            "attributes": { "function": "Command point of head and neck" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "HT7",
+      "names": {
+        "primary": "Shenmen",
+        "code": "HT7",
+        "chinese": "神门",
+        "alternates": ["Spirit Gate", "Mind Door"]
+      },
+      "location": {
+        "position": { "x": 0.14, "y": 0.4, "z": -0.02 },
+        "region": "hand",
+        "anatomicalDescription": "On the wrist, at the ulnar end of the transverse crease of the wrist, in the depression on the radial side of the flexor carpi ulnaris tendon.",
+        "locatingMethod": "At the wrist crease on the little finger side, in the small depression."
+      },
+      "meridians": [
+        { "meridianId": "heart", "schoolId": "tcm-classical", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "fire",
+        "pointType": "source",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "five-element",
+            "attributes": { "function": "Earth point on Fire meridian" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "CV6",
+      "names": {
+        "primary": "Qihai",
+        "code": "CV6",
+        "chinese": "气海",
+        "alternates": ["Sea of Qi", "Sea of Energy"]
+      },
+      "location": {
+        "position": { "x": 0, "y": 0.52, "z": 0.12 },
+        "region": "abdomen",
+        "anatomicalDescription": "On the anterior midline, 1.5 cun below the umbilicus.",
+        "locatingMethod": "On the midline, about two finger-widths below the navel."
+      },
+      "meridians": [
+        { "meridianId": "conception", "schoolId": "tcm-classical", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": null,
+        "pointType": "other",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-classical",
+            "attributes": { "function": "Tonifies original qi" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "pregnancy": "Avoid during pregnancy",
+        "contraindications": ["Educational exploration only"]
+      }
+    },
+    {
+      "id": "BL23",
+      "names": {
+        "primary": "Shenshu",
+        "code": "BL23",
+        "chinese": "肾俞",
+        "alternates": ["Kidney Shu", "Kidney Transporting Point"]
+      },
+      "location": {
+        "position": { "x": 0.06, "y": 0.58, "z": -0.1 },
+        "region": "lower_back",
+        "anatomicalDescription": "On the back, 1.5 cun lateral to the lower border of the spinous process of the 2nd lumbar vertebra.",
+        "locatingMethod": "On the lower back, about two finger-widths from the spine at waist level."
+      },
+      "meridians": [
+        { "meridianId": "bladder", "schoolId": "tcm-classical", "isPrimary": true }
+      ],
+      "traditionalAttributes": {
+        "element": "water",
+        "pointType": "associated",
+        "schoolSpecificAttributes": [
+          {
+            "schoolId": "tcm-classical",
+            "attributes": { "function": "Back-Shu point of Kidney" }
+          }
+        ]
+      },
+      "cautions": {
+        "general": ["Use gentle pressure only"],
+        "contraindications": ["Educational exploration only"]
+      }
+    }
+  ]
+}
